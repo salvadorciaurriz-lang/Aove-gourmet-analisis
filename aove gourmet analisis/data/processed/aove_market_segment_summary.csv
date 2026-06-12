@@ -1,0 +1,4 @@
+benchmark_segment,products,avg_price_per_liter,min_price_per_liter,max_price_per_liter,avg_price
+Premium gourmet,3,23.05333333333333,16.58,27.58,11.526666666666666
+Medio ecológico,5,13.632,12.9,14.1,6.816
+Entrada,3,9.686666666666667,8.5,10.58,4.843333333333334
